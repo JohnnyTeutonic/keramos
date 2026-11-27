@@ -208,3 +208,13 @@ The [ORT #33768 author](https://github.com/microsoft/onnxruntime/pull/33768#issu
 ## Upstream observation (18 November 2026)
 
 [ORT PR #33768](https://github.com/microsoft/onnxruntime/pull/33768) remains open and unmerged at head `3a800f7b870614026f320cacb3a24d729bac5022`. The [previous human approval](https://github.com/microsoft/onnxruntime/pull/33768#pullrequestreview-5817385314) for `866a22a4` is now dismissed. The [author reports](https://github.com/microsoft/onnxruntime/pull/33768#issuecomment-6943906441) a NumPy 2.x casting fix in the test suite and requests a CI run for `5cdedcd392`. That comment does not establish CI success or an original-reproduction retest on the current head.
+
+## Supplementary observation — 28 November 2026 (Sydney)
+
+This is a partial upstream check; earlier observations and numerical bounds remain historical records. Microsoft ONNX Runtime PR #33768 still returns HTTP 404, so its current status cannot be verified. Do not infer closure, deletion or a fix from that response.
+
+- Transformers Mamba PR [#50250](https://github.com/huggingface/transformers/pull/50250) remains open and unmerged at `03372be530fc3a418ea3661c16fb7ef22906cf0b`. ArthurZucker approved that head on 19 November at 05:39:57 UTC. Approval is maintainer review, not a merged or released fix.
+- Correction to the earlier absence-of-port observation: Mixtral new-loader PR [#50755](https://github.com/huggingface/transformers/pull/50755) exists and is open and unmerged at `7b1955d1427985cf6f8c81c7d65373d03411d311`. Qwen3 new-loader PR [#51173](https://github.com/huggingface/transformers/pull/51173) is also open and unmerged at `9a473ac4946ee9d8c4824e299c536cac8d17cf60`. These are submitted candidate implementations; this check does not establish that either fixes the original reproduction.
+- Related Mamba PR [#51180](https://github.com/huggingface/transformers/pull/51180) is merged as `3df5bbbfa230cbfe19baa7cb6aec1feff56bc085`. Its merge alone is not evidence of a fix for the cached multi-token reproduction; #50250 remains unmerged.
+
+Claude Opus 5.5's W7 report, dated 28 November 2026, additionally records release retests and regression-history checks. Those observations await reconciliation with this registry's individual entries; this partial live check does not claim a complete refresh of all twelve issues.

@@ -1442,4 +1442,14 @@
   "checked_at_utc": "2026-11-17T22:01:48Z",
   "observation_timezone": "Australia/Sydney",
   "maintained_by": "Daily scheduled review, with publication on meaningful verified changes"
+,
+  "supplementary_observation_2026_11_28": {
+    "scope": "Partial live GitHub check; historical issue observations retained",
+    "ort_33768_check": "HTTP 404; current status unverified",
+    "transformers_50250": {"state":"open","merged":false,"head":"03372be530fc3a418ea3661c16fb7ef22906cf0b","reviewer":"ArthurZucker","review":"APPROVED","review_submitted_at":"2026-11-19T05:39:57Z"},
+    "transformers_50755": {"state":"open","merged":false,"head":"7b1955d1427985cf6f8c81c7d65373d03411d311","classification":"submitted candidate; original-reproduction fix unverified"},
+    "transformers_51173": {"state":"open","merged":false,"head":"9a473ac4946ee9d8c4824e299c536cac8d17cf60","classification":"submitted candidate; original-reproduction fix unverified"},
+    "transformers_51180": {"merged":true,"merge_commit":"3df5bbbfa230cbfe19baa7cb6aec1feff56bc085","classification":"related merge; not established as cached multi-token fix"},
+    "w7_report": "Claude Opus 5.5, 28 November 2026; release retests and history pending entry-level reconciliation"
+  }
 }
